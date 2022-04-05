@@ -4,3 +4,12 @@
 - Doing loss function analysis
 
 - Use a aux segmentation task
+
+# April 5
+
+- Implemented unsupervised loss via torch.index_put, need to look into how to batch the operations
+- Confirmed that specular surfaces have large L1 and SSIM loss under g.t. depth
+- How to evaluate that any other loss metric we come up with is better than L1?
+- Ideas for other loss metrics: 
+  - Do pixels belong to the same semantic class
+  - Calculate feature maps for real and estimated images and take L1 distance on those feature maps instead 
