@@ -17,3 +17,4 @@
 # April 12
 
 - How to combine pixel and perceptual losses? Take min sensitivity? Take combination?
+- Quality metric disagrees with visualization? Do we trust it? Maybe expand to quality profile over a range of disturbances? 
