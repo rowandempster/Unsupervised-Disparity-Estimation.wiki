@@ -13,3 +13,7 @@
 - Ideas for other loss metrics: 
   - Do pixels belong to the same semantic class
   - Calculate feature maps for real and estimated images and take L1 distance on those feature maps instead 
+
+# April 12
+
+- How to combine pixel and perceptual losses? Take min sensitivity? Take combination?
