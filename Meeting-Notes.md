@@ -17,4 +17,9 @@
 # April 12
 
 - How to combine pixel and perceptual losses? Take min sensitivity? Take combination?
+  - Don't know yet, but combination seems non-optimal, ask Yuri about it :)
 - Quality metric disagrees with visualization? Do we trust it? Maybe expand to quality profile over a range of disturbances? 
+  - Can't think any of reason why not to trust it. Going to ask Yuri about how to assess the discriminative efficacy of loss functions.
+  - Also try experimenting with different disturbance distributions; e.g. all the same amount positive
+- Schedule office hours w/ Yuri on the 14th
+
